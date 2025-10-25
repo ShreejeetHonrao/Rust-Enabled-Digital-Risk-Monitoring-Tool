@@ -1,0 +1,66 @@
+{
+  "_comment": "This is the manifest file for the Domain Checker extension",
+  "manifest_version": 3,
+
+  "_comment_name": "Name of the Chrome extension",
+  "name": "Domain Checker",
+
+  "_comment_version": "Version number of the extension",
+  "version": "1.0",
+
+  "_comment_description": "Short description of what the extension does",
+  "description": "Detects suspicious URLs directly in the browser before opening.",
+
+  "_comment_permissions": "Permissions required for the extension to function properly",
+  "permissions": [
+    "tabs",
+    "storage",
+    "webNavigation",
+    "notifications",
+    "activeTab"
+  ],
+  
+  "_comment_host_permissions": "URLs the extension has permission to interact with",
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "*://*/*"
+  ],
+
+  "_comment_action": "Defines the popup UI when the extension icon is clicked",
+  "action": {
+    "default_popup": "templates/warning.html"
+  },
+
+  "_comment_background": "Background script for handling extension logic",
+  "background": {
+    "service_worker": "static/JS/background.js"
+  },
+
+  "_comment_icons": "Icons displayed in the browser for the extension",
+  "icons": {
+    "48": "static/images/default-icon.png",
+    "128": "static/images/default-icon.png"
+  },
+
+  "_comment_web_accessible_resources": "Defines resources accessible from content scripts and other parts of the extension",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "domain.txt",
+        "templates/warning.html",
+        "static/images/default-icon.png",
+        "static/JS/*",
+        "templates/warning.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "_comment_content_scripts": "Injects scripts into all web pages for real-time monitoring",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["static/JS/content.js"]
+    }
+  ]
+}

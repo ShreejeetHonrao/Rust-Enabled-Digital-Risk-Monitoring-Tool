@@ -1,0 +1,26 @@
+[package]
+name = "cyber_took_kit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-files = "0.6"
+tera = "1.20.0"
+actix-web = "4.9.0"
+serde = { version = "1.0", features = ["derive"] }
+fuzzy-matcher = "0.3"
+reqwest = { version = "0.11", features = ["json"] }
+serde_json = "1.0"
+dotenv = "0.15"
+web-view = "0.7.3"
+url = "2.4.1"
+mockito = "0.31"
+tokio = { version = "1", features = ["full"] }
+tempfile = "3.3"
+
+[dev-dependencies]
+actix-rt = "2.0"
+actix-web = "4"
+
+# [lib]
+# path = "src/main.rs"

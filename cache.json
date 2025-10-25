@@ -1,0 +1,144 @@
+{
+  "github.com": {
+    "domain_name": "github.com",
+    "created_date": "2007-10-09T18:20:50+0000",
+    "updated_date": "2024-09-07T09:16:33+0000",
+    "expires_date": "2026-10-09T00:00:00+0000",
+    "registrar_name": "MarkMonitor, Inc.",
+    "registrar_iana_id": "292",
+    "registrant_organization": "GitHub, Inc.",
+    "registrant_state": "CA",
+    "registrant_country": "UNITED STATES",
+    "administrative_contact": {
+      "organization": "GitHub, Inc.",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Admin Organization: GitHub, Inc.\nAdmin State/Province: CA\nAdmin Country: US\nAdmin Email: Select Request Email Form at https://domains.markmonitor.com/whois/github.com"
+    },
+    "technical_contact": {
+      "organization": "GitHub, Inc.",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Tech Organization: GitHub, Inc.\nTech State/Province: CA\nTech Country: US\nTech Email: Select Request Email Form at https://domains.markmonitor.com/whois/github.com"
+    },
+    "name_servers": [
+      "dns4.p08.nsone.net",
+      "ns-421.awsdns-52.com",
+      "ns-1707.awsdns-21.co.uk",
+      "dns3.p08.nsone.net",
+      "ns-520.awsdns-01.net",
+      "dns1.p08.nsone.net",
+      "ns-1283.awsdns-32.org",
+      "dns2.p08.nsone.net"
+    ],
+    "status": [
+      "clientUpdateProhibited",
+      "clientTransferProhibited",
+      "clientDeleteProhibited"
+    ]
+  },
+  "facebook.com": {
+    "domain_name": "facebook.com",
+    "created_date": "1997-03-29T05:00:00Z",
+    "updated_date": "2024-04-24T19:06:13Z",
+    "expires_date": "2033-03-30T04:00:00Z",
+    "registrar_name": "RegistrarSafe, LLC",
+    "registrar_iana_id": "3237",
+    "registrant_organization": "Meta Platforms, Inc.",
+    "registrant_state": "CA",
+    "registrant_country": "UNITED STATES",
+    "administrative_contact": {
+      "organization": "Meta Platforms, Inc.",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Admin Name: Domain Admin\nAdmin Organization: Meta Platforms, Inc.\nAdmin Street: 1601 Willow Rd\nAdmin City: Menlo Park\nAdmin State/Province: CA\nAdmin Postal Code: 94025\nAdmin Country: US\nAdmin Phone: +1.6505434800\nAdmin Email: domain@fb.com"
+    },
+    "technical_contact": {
+      "organization": "Meta Platforms, Inc.",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Tech Name: Domain Admin\nTech Organization: Meta Platforms, Inc.\nTech Street: 1601 Willow Rd\nTech City: Menlo Park\nTech State/Province: CA\nTech Postal Code: 94025\nTech Country: US\nTech Phone: +1.6505434800\nTech Email: domain@fb.com"
+    },
+    "name_servers": [
+      "D.NS.FACEBOOK.COM",
+      "A.NS.FACEBOOK.COM",
+      "B.NS.FACEBOOK.COM",
+      "C.NS.FACEBOOK.COM"
+    ],
+    "status": [
+      "clientDeleteProhibited",
+      "clientTransferProhibited",
+      "clientUpdateProhibited",
+      "serverDeleteProhibited",
+      "serverTransferProhibited",
+      "serverUpdateProhibited"
+    ]
+  },
+  "google.com": {
+    "domain_name": "google.com",
+    "created_date": "1997-09-15T07:00:00+0000",
+    "updated_date": "2024-08-02T02:17:33+0000",
+    "expires_date": "2028-09-13T07:00:00+0000",
+    "registrar_name": "MarkMonitor, Inc.",
+    "registrar_iana_id": "292",
+    "registrant_organization": "Google LLC",
+    "registrant_state": "CA",
+    "registrant_country": "UNITED STATES",
+    "administrative_contact": {
+      "organization": "Google LLC",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Admin Organization: Google LLC\nAdmin State/Province: CA\nAdmin Country: US\nAdmin Email: Select Request Email Form at https://domains.markmonitor.com/whois/google.com"
+    },
+    "technical_contact": {
+      "organization": "Google LLC",
+      "state": "CA",
+      "country": "UNITED STATES",
+      "raw_text": "Tech Organization: Google LLC\nTech State/Province: CA\nTech Country: US\nTech Email: Select Request Email Form at https://domains.markmonitor.com/whois/google.com"
+    },
+    "name_servers": [
+      "ns3.google.com",
+      "ns2.google.com",
+      "ns4.google.com",
+      "ns1.google.com"
+    ],
+    "status": [
+      "clientUpdateProhibited",
+      "clientTransferProhibited",
+      "clientDeleteProhibited",
+      "serverUpdateProhibited",
+      "serverTransferProhibited",
+      "serverDeleteProhibited"
+    ]
+  },
+  "whois.com": {
+    "domain_name": "whois.com",
+    "created_date": "1995-04-11T04:00:00Z",
+    "updated_date": "2020-07-31T05:29:51Z",
+    "expires_date": "2028-04-12T04:00:00Z",
+    "registrar_name": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+    "registrar_iana_id": "303",
+    "registrant_organization": "Whois Digital Pte Ltd",
+    "registrant_state": "Singapore",
+    "registrant_country": "SINGAPORE",
+    "administrative_contact": {
+      "organization": "Whois Digital Pte Ltd",
+      "state": "Singapore",
+      "country": "SINGAPORE",
+      "raw_text": "Admin Name: Domain Administrator\nAdmin Organization: Whois Digital Pte Ltd\nAdmin Street: 9A Jasmine Road\nAdmin City: Singapore\nAdmin State/Province: Singapore\nAdmin Postal Code: 576582\nAdmin Country: SG\nAdmin Phone: +65.31507504\nAdmin Email: dnsadmin@whois.com"
+    },
+    "technical_contact": {
+      "organization": "Whois Digital Pte Ltd",
+      "state": "Singapore",
+      "country": "SINGAPORE",
+      "raw_text": "Tech Name: Domain Administrator\nTech Organization: Whois Digital Pte Ltd\nTech Street: 9A Jasmine Road\nTech City: Singapore\nTech State/Province: Singapore\nTech Postal Code: 576582\nTech Country: SG\nTech Phone: +65.31507504\nTech Email: dnsadmin@whois.com"
+    },
+    "name_servers": [
+      "anastasia.ns.cloudflare.com",
+      "roman.ns.cloudflare.com"
+    ],
+    "status": [
+      "clientTransferProhibited"
+    ]
+  }
+}
